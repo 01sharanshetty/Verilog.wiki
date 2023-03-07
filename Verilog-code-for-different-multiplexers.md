@@ -2,14 +2,11 @@
 
 ## 2:1 multiplexer (Data flow model)
 
-module m2_1(D0, D1, S, Y);
-
-output Y;
-input D0, D1, S;
-
-assign Y=(S)?D1:D0;
-
-endmodule
+    module m2_1(D0, D1, S, Y);
+    output Y;
+    input D0, D1, S;
+    assign Y=(S)?D1:D0;
+    endmodule
 
 
 ## 4:1 multiplexer (Data flow model)
