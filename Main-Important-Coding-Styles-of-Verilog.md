@@ -1,4 +1,3 @@
-# Main Important Coding Styles of Verilog
 
 ## 1. Behavioral model (Algorithmic level)
 ## 2. Dataflow model
