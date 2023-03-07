@@ -1,10 +1,4 @@
 
-## 1. Behavioral model (Algorithmic level)
-## 2. Dataflow model
-## 3. Gate level model (Structural level)
-
-
-# ---------------------------------------------------------------------------------------------------
 
 
 
