@@ -1,7 +1,7 @@
 
 
 ## 2:1 multiplexer (Data flow model)
-### Code
+
 module m2_1(D0, D1, S, Y);
 
 output Y;
@@ -14,7 +14,7 @@ endmodule
 
 ## 4:1 multiplexer (Data flow model)
 
-### Code
+
 module m41 ( input a, 
 input b, 
 input c, 
@@ -28,7 +28,7 @@ endmodule
 
 ## 8:1 multiplexer (Data flow model)
 
-### Code
+
 module m81(output out, input D0, D1, D2, D3, D4, D5, D6, D7, S0, S1, S2);
 
 assign S1bar=~S1;
