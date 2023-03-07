@@ -1,4 +1,4 @@
-# Verilog code for different adders and subtractors
+
 ## Half adder (Data flow model)
 ### Code
 module Half_adder(output S, C, input X, Y);
