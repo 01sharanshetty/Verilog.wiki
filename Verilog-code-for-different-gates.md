@@ -7,9 +7,7 @@
 
 
     module NOT_GATE(output Y, input A);
-
     not (Y, A);
-
     endmodule
 
 ## AND gate
