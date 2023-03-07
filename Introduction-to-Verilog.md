@@ -12,7 +12,7 @@ Verilog is a hardware description language (HDL) used in digital circuit design 
 
 # Why Verilog?
 
-Verilog is a popular choice for digital circuit design for several reasons:
+### Verilog is a popular choice for digital circuit design for several reasons:
 Hardware Description Language (HDL): Verilog is a hardware description language, which means it is specifically designed for describing digital circuits. This makes it a more natural language for digital design than general-purpose programming languages like C or Python.
 Abstraction levels: Verilog allows designers to work at different levels of abstraction, from high-level behavioral descriptions to low-level gate-level descriptions. This flexibility allows designers to choose the level of detail that is appropriate for the design stage and the complexity of the system.
 Simulation and verification: Verilog supports simulation and verification, which allows designers to test and debug their designs before they are actually implemented in hardware. This reduces the risk of errors and can save time and money in the long run.
