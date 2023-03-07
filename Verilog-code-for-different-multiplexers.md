@@ -1,4 +1,4 @@
-## Gate level
+
 
 ## 2:1 multiplexer (Data flow model)
 ### Code
