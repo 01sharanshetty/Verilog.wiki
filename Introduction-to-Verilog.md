@@ -3,14 +3,14 @@ Welcome to the Verilog wiki!
 
 
 
-What is Verilog?
+# What is Verilog?
 
 Verilog is a hardware description language (HDL) used in digital circuit design and simulation. Verilog is used to describe digital circuits at different levels of abstraction, from high-level behavioral models to low-level gate-level descriptions. It allows designers to specify the functionality of a circuit in a concise and precise way, and to simulate and verify the behavior of the circuit before it is actually built.
 
 
 
 
-Why Verilog?
+# Why Verilog?
 
 Verilog is a popular choice for digital circuit design for several reasons:
 Hardware Description Language (HDL): Verilog is a hardware description language, which means it is specifically designed for describing digital circuits. This makes it a more natural language for digital design than general-purpose programming languages like C or Python.
@@ -20,7 +20,7 @@ Tool support: Verilog is supported by a wide range of electronic design automati
 Industry standard: Verilog is an industry standard, which means that it is widely used and supported by hardware and software vendors. This makes it a safe choice for digital design, as designers can be confident that their designs will be compatible with other tools and hardware.
 
 
-What are the disadvantages of using verilog?
+# What are the disadvantages of using verilog?
 
 While Verilog has many advantages as a hardware description language, there are also some disadvantages to consider:
 Steep learning curve: Verilog can be difficult to learn for those who are not familiar with digital circuit design. The syntax and concepts can be complex and may require a significant amount of time and effort to master.
@@ -35,7 +35,7 @@ Limited support for mixed-signal designs: While Verilog is well-suited for digit
 
 
 
-When Verilog?
+# When Verilog?
 
 
 Verilog is used in digital circuit design, specifically for designing and verifying digital systems at various levels of abstraction. It is commonly used for designing integrated circuits (ICs), field-programmable gate arrays (FPGAs), and application-specific integrated circuits (ASICs).
@@ -48,7 +48,7 @@ ASIC design: Verilog is commonly used in ASIC (Application-Specific Integrated C
 
 
 
-How to implement?
+# How to implement?
 
 Using Verilog involves several steps, including creating a design, writing Verilog code to describe the design, and simulating and verifying the design. Here's a general overview of the process:
 
@@ -60,22 +60,22 @@ Synthesize and implement the design: Once the design has been verified, it can b
 The specific steps and tools used in the Verilog design process may vary depending on the design and the tools and platforms used. It's important to have a solid understanding of digital circuit design concepts and Verilog syntax before attempting to use Verilog.
 
 
-Main Important Coding Styles of Verilog
+# Main Important Coding Styles of Verilog
 
-Behavioral model (Algorithmic level)
-Dataflow model
-Gate level model (Structural level)
-
-
+## Behavioral model (Algorithmic level)
+## Dataflow model
+## Gate level model (Structural level)
 
 
 
 
-Behavioral model (Algorithmic level)
+
+
+## Behavioral model (Algorithmic level)
 In Verilog, a behavioral model is a high-level description of a digital circuit that describes its function and behavior using a set of algorithms or equations. It is often used to create an initial design that can be refined and optimized at a later stage.
 Behavioral models describe the function of a digital circuit without specifying the underlying hardware components or implementation details.
 
-For example:
+### For example:
 
 
 
@@ -100,13 +100,13 @@ endmodule
 
 
 
-Dataflow model
+## Dataflow model
 
 The dataflow model in Verilog is a style of digital circuit modeling that describes how signals flow through a circuit. In the dataflow model, Verilog code is written using a set of equations that describe the logical relationships between inputs and outputs.
 
 The designer specifies the behavior of the circuit in terms of the data flow, rather than the explicit sequence of operations that should be performed to generate the output.
 
-For example:
+### For example:
 
 
 
@@ -123,13 +123,13 @@ assign o = (~s[1] & ~s[0] & i[0]) | (~s[1] & s[0] & i[1]) | (s[1] & ~s[0] & i[2]
 endmodule
 
 
-Gate level model (Structural level)
+## Gate level model (Structural level)
 
 
 The gate-level model in Verilog is a low-level digital circuit modeling style that describes the circuit using a collection of logic gates and their interconnections. In this model, Verilog code is written as a netlist of gates that are interconnected to form the circuit.
 In the gate-level model, each logic gate is specified by its functionality, such as AND, OR, NOT, and so on. 
 
-For example:
+### For example:
 
 
 
@@ -152,65 +152,66 @@ endmodule
 
 
 
-Verilog code for different gates (Gate Level)
+# Verilog code for different gates (Gate Level)
 
-NOT gate
-
-
+## NOT gate
 
 
-Code
+
+
+### Code
 module NOT_gate_level(output Y, input A);
     not (Y, A);
 endmodule
 
-AND gate
-Code
+## AND gate
+### Code
 module AND_2(output Y, input A, B);
 and(Y, A, B); 
 endmodule
-OR gate
-Code
+## OR gate
+### Code
 module OR_2_gate_level(output Y, input A, B);
 or(Y, A, B); 
 endmodule
 
-NAND gate
-Code
+## NAND gate
+### Code
 module NAND_2_gate_level(output Y, input A, B);
 wire Yd;
 and(Yd, A, B);
 not(Y, Yd);
 endmodule
 
-NOR gate
+## NOR gate
+### code
 module NOR_2_gate_level(output Y, input A, B);
    nor(Y, A, B); 
 endmodule
 
-XOR gate
-Code
+## XOR gate
+### Code
 module XOR_2_gate_level(output Y, input A, B);
 xor (Y, A, B); 
 endmodule
 
-XNOR gate
-Code
+## XNOR gate
+### Code
 module XNOR_2(output Y, input A, B);
 xnor(Y, A, B);
 endmodule
 
 
-Verilog code for different adders and subtractors
-Half adder (Data flow model)
-Code
+# Verilog code for different adders and subtractors
+## Half adder (Data flow model)
+### Code
 module Half_adder(output S, C, input X, Y);
 assign S = X ^ Y;
 assign C = X & Y;
 endmodule
 
-Full adder (Behavioral model)
-Code
+## Full adder (Behavioral model)
+### Code
 `timescale 1ns / 1ps
 module full_adder( A, B, Cin, S, Cout);
 
@@ -271,26 +272,26 @@ end
 
 endmodule
 
-Half subtractor (Data flow model)
-Code
+## Half subtractor (Data flow model)
+### Code
 module Half_Subtractor_2(output D, B, input X, Y);
 assign D = X ^ Y;
 assign B = ~X & Y;
 endmodule
 
-Full subtractor (Data flow model)
-Code
+## Full subtractor (Data flow model)
+### Code
 module Full_Subtractor_3(output D, B, input X, Y, Z);
 assign D = X ^ Y ^ Z;
 assign B = ~X & (Y^Z) | Y & Z;
 endmodule
 
 
-Verilog code for different flipflops 
+# Verilog code for different flipflops 
 
-SR flipflop (Gate Level)
+## SR flipflop (Gate Level)
 
-Code
+### Code
 module srff_gate(q, qbar, s, r, clk);
 
 input s,r,clk; 
@@ -306,9 +307,9 @@ nand (qbar,nand2_out,q);
 
 endmodule
 
-D flipflop (Behavioral model)
+## D flipflop (Behavioral model)
 
-Code
+### Code
 module dff_behavioral(d,clk,clear,q,qbar); 
 input d, clk, clear; 
 output reg q, qbar; 
@@ -323,9 +324,9 @@ qbar = !d;
 end 
 endmodule
 
-JK flipflop (Gate level)
+## JK flipflop (Gate level)
 
-Code
+### Code
 module jkff_gate(q,qbar,clk,j,k);
 
 input j,k,clk;
@@ -343,10 +344,10 @@ endmodule
 
 
 
-Verilog code for different multiplexers (Gate Level)
+# Verilog code for different multiplexers (Gate Level)
 
-2:1 multiplexer (Data flow model)
-Code
+## 2:1 multiplexer (Data flow model)
+### Code
 module m21(D0, D1, S, Y);
 
 output Y;
@@ -357,9 +358,9 @@ assign Y=(S)?D1:D0;
 endmodule
 
 
-4:1 multiplexer (Data flow model)
+## 4:1 multiplexer (Data flow model)
 
-Code
+### Code
 module m41 ( input a, 
 input b, 
 input c, 
@@ -371,9 +372,9 @@ output out);
 
 endmodule
 
-8:1 multiplexer (Data flow model)
+## 8:1 multiplexer (Data flow model)
 
-Code
+### Code
 module m81(output out, input D0, D1, D2, D3, D4, D5, D6, D7, S0, S1, S2);
 assign S1bar=~S1;
 assign S0bar=~S0;
