@@ -67,7 +67,7 @@ The specific steps and tools used in the Verilog design process may vary dependi
 ## Gate level model (Structural level)
 
 
-
+# ---------------------------------------------------------------------------------------------------
 
 
 
