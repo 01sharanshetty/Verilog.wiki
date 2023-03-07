@@ -4,7 +4,7 @@
 | Serial No | Contents |
 | --------- | -------- |
 | 1| [Introduction to Verilog](https://github.com/01sharanshetty/Verilog/wiki/Introduction-to-Verilog) |
-|  2|  |
+|  2| [Main Important Coding Styles of Veril](https://github.com/01sharanshetty/Verilog/wiki/Main-Important-Coding-Styles-of-Verilog) |
 | 3 |  |
 | 4 |  |
 | 5 |  |
