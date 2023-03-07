@@ -15,7 +15,7 @@ In Verilog, a behavioral model is a high-level description of a digital circuit 
 Behavioral models describe the function of a digital circuit without specifying the underlying hardware components or implementation details.
 
 
-    module Mux_4to1(input [3:0] i,input [1:0] s,output reg o);
+    module Mux_4_1(input [3:0] i,input [1:0] s,output reg o);
     always @(s or i)
     begin
     case (s)
@@ -38,7 +38,7 @@ The dataflow model in Verilog is a style of digital circuit modeling that descri
 The designer specifies the behavior of the circuit in terms of the data flow, rather than the explicit sequence of operations that should be performed to generate the output.
 
 
-     module Mux_4to1_df(input [3:0] i,input [1:0] s,output o);
+     module Mux_4_1_df(input [3:0] i,input [1:0] s,output o);
      assign o = (~s[1] & ~s[0] & i[0]) | (~s[1] & s[0] & i[1]) | (s[1] & ~s[0] & i[2]) | (s[1] & s[0] & i[3]);
      endmodule
 
@@ -50,7 +50,7 @@ The gate-level model in Verilog is a low-level digital circuit modeling style th
 In the gate-level model, each logic gate is specified by its functionality, such as AND, OR, NOT, and so on. 
 
 
-      module Mux_4to1_gate(input [3:0] i,input [1:0] s,output o);
+      module Mux_4_1_gate(input [3:0] i,input [1:0] s,output o);
       wire NS0, NS1;
       wire Y0, Y1, Y2, Y3;
       not N1(NS0, s[0]);
