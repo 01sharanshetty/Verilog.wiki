@@ -1,39 +1,42 @@
-## Gate level
+
 
 ## NOT gate
 
 
 
 
-### Code
-module NOT_gate_level(output Y, input A);
+
+    module NOT_GATE(output Y, input A);
+
     not (Y, A);
-endmodule
+
+    endmodule
 
 ## AND gate
-### Code
-module AND_2(output Y, input A, B);
-and(Y, A, B); 
-endmodule
+
+    module AND_GATE(output Y, input A, B);
+    and(Y, A, B); 
+    endmodule
+
 ## OR gate
-### Code
-module OR_2_gate_level(output Y, input A, B);
-or(Y, A, B); 
-endmodule
+
+    module OR_GATE(output Y, input A, B);
+    or(Y, A, B); 
+    endmodule
 
 ## NAND gate
-### Code
-module NAND_2_gate_level(output Y, input A, B);
-wire Yd;
-and(Yd, A, B);
-not(Y, Yd);
-endmodule
+
+    module NAND_GATE(output Y, input A, B);
+    wire Z;
+    and(Z, A, B);
+    not(Y, Z);
+    endmodule
 
 ## NOR gate
-### code
-module NOR_2_gate_level(output Y, input A, B);
-   nor(Y, A, B); 
-endmodule
+
+    module NOR_2_gate_level(output Y, input A, B);
+    nor(Y, A, B); 
+    endmodule
 
 ## XOR gate
 ### Code
