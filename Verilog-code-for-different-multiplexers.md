@@ -15,7 +15,7 @@ endmodule
 ## 4:1 multiplexer (Data flow model)
 
 
-module m41 ( input a, 
+module m4_1 ( input a, 
 input b, 
 input c, 
 input d, 
@@ -29,7 +29,7 @@ endmodule
 ## 8:1 multiplexer (Data flow model)
 
 
-module m81(output out, input D0, D1, D2, D3, D4, D5, D6, D7, S0, S1, S2);
+module m8_1(output out, input D0, D1, D2, D3, D4, D5, D6, D7, S0, S1, S2);
 
 assign S1bar=~S1;
 
