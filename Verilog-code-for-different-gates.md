@@ -34,19 +34,19 @@
 
 ## NOR gate
 
-    module NOR_2_gate_level(output Y, input A, B);
+    module NOR_GATE(output Y, input A, B);
     nor(Y, A, B); 
     endmodule
 
 ## XOR gate
-### Code
-module XOR_2_gate_level(output Y, input A, B);
-xor (Y, A, B); 
-endmodule
+
+    module XOR_GATE(output Y, input A, B);
+    xor (Y, A, B); 
+    endmodule
 
 ## XNOR gate
-### Code
-module XNOR_2(output Y, input A, B);
-xnor(Y, A, B);
-endmodule
+
+    module XNOR_GATE(output Y, input A, B);
+    xnor(Y, A, B);
+    endmodule
 
