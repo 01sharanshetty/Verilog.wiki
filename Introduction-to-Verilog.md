@@ -50,11 +50,16 @@ While Verilog has many advantages as a hardware description language, there are 
 
 
 Verilog is used in digital circuit design, specifically for designing and verifying digital systems at various levels of abstraction. It is commonly used for designing integrated circuits (ICs), field-programmable gate arrays (FPGAs), and application-specific integrated circuits (ASICs).
+
 Here are some examples of when Verilog might be used:
-Designing digital circuits: Verilog is commonly used for designing digital circuits at various levels of abstraction, including behavioral, RTL (register transfer level), and gate level. It allows designers to create complex digital systems that can be simulated and verified before implementation.
-Verification of digital systems: Verilog is often used for simulation and verification of digital systems to ensure they meet the desired specifications. It allows designers to test and debug their designs before implementation, reducing the risk of errors and saving time and money.
-FPGA design: Verilog is commonly used for FPGA (Field-Programmable Gate Array) design, which involves programming an FPGA to perform a specific function. Verilog code is used to describe the functionality of the FPGA and can be used to verify the design before it is implemented on the FPGA.
-ASIC design: Verilog is commonly used in ASIC (Application-Specific Integrated Circuit) design, which involves creating custom ICs for a specific application. Verilog code is used to describe the functionality of the ASIC and can be used to simulate and verify the design before it is fabricated.
+
+1. Designing digital circuits: Verilog is commonly used for designing digital circuits at various levels of abstraction, including behavioral, RTL (register transfer level), and gate level. It allows designers to create complex digital systems that can be simulated and verified before implementation.
+
+2. Verification of digital systems: Verilog is often used for simulation and verification of digital systems to ensure they meet the desired specifications. It allows designers to test and debug their designs before implementation, reducing the risk of errors and saving time and money.
+
+3. FPGA design: Verilog is commonly used for FPGA (Field-Programmable Gate Array) design, which involves programming an FPGA to perform a specific function. Verilog code is used to describe the functionality of the FPGA and can be used to verify the design before it is implemented on the FPGA.
+
+4. ASIC design: Verilog is commonly used in ASIC (Application-Specific Integrated Circuit) design, which involves creating custom ICs for a specific application. Verilog code is used to describe the functionality of the ASIC and can be used to simulate and verify the design before it is fabricated.
 
 
 
@@ -64,25 +69,31 @@ ASIC design: Verilog is commonly used in ASIC (Application-Specific Integrated C
 Using Verilog involves several steps, including creating a design, writing Verilog code to describe the design, and simulating and verifying the design. Here's a general overview of the process:
 
 
-Define the design: Before writing Verilog code, you need to define the design you want to create. This may involve creating a high-level specification, identifying the inputs and outputs, and determining the required functionality of the design.
-Write Verilog code: Once you have defined the design, you can begin writing Verilog code to describe the functionality of the design. Verilog code typically includes modules, which are building blocks that describe different parts of the design, and wires and registers, which describe the connections between modules and the storage of data.
-Simulate and verify the design: After writing Verilog code, you can simulate and verify the design using a Verilog simulator. This involves creating testbenches, which are modules that provide input stimuli to the design, and running simulations to verify that the design meets the desired specifications.
-Synthesize and implement the design: Once the design has been verified, it can be synthesized and implemented in hardware. This involves converting the Verilog code to a hardware description language, such as VHDL or a netlist, and programming an FPGA or ASIC to perform the desired function.
-The specific steps and tools used in the Verilog design process may vary depending on the design and the tools and platforms used. It's important to have a solid understanding of digital circuit design concepts and Verilog syntax before attempting to use Verilog.
+1. Define the design: Before writing Verilog code, you need to define the design you want to create. This may involve creating a high-level specification, identifying the inputs and outputs, and determining the required functionality of the design.
+
+2. Write Verilog code: Once you have defined the design, you can begin writing Verilog code to describe the functionality of the design. Verilog code typically includes modules, which are building blocks that describe different parts of the design, and wires and registers, which describe the connections between modules and the storage of data. 
+
+3. Simulate and verify the design: After writing Verilog code, you can simulate and verify the design using a Verilog simulator. This involves creating testbenches, which are modules that provide input stimuli to the design, and running simulations to verify that the design meets the desired specifications.
+
+4. Synthesize and implement the design: Once the design has been verified, it can be synthesized and implemented in hardware. This involves converting the Verilog code to a hardware description language, such as VHDL or a netlist, and programming an FPGA or ASIC to perform the desired function.
+
+
 
 
 # Main Important Coding Styles of Verilog
 
-## Behavioral model (Algorithmic level)
-## Dataflow model
-## Gate level model (Structural level)
+## 1. Behavioral model (Algorithmic level)
+## 2. Dataflow model
+## 3. Gate level model (Structural level)
 
 
 # ---------------------------------------------------------------------------------------------------
 
 
 
-## Behavioral model (Algorithmic level)
+
+
+## 1. Behavioral model (Algorithmic level)
 In Verilog, a behavioral model is a high-level description of a digital circuit that describes its function and behavior using a set of algorithms or equations. It is often used to create an initial design that can be refined and optimized at a later stage.
 Behavioral models describe the function of a digital circuit without specifying the underlying hardware components or implementation details.
 
@@ -111,7 +122,7 @@ endmodule
 
 
 
-## Dataflow model
+## 2. Dataflow model
 
 The dataflow model in Verilog is a style of digital circuit modeling that describes how signals flow through a circuit. In the dataflow model, Verilog code is written using a set of equations that describe the logical relationships between inputs and outputs.
 
@@ -134,7 +145,7 @@ assign o = (~s[1] & ~s[0] & i[0]) | (~s[1] & s[0] & i[1]) | (s[1] & ~s[0] & i[2]
 endmodule
 
 
-## Gate level model (Structural level)
+## 3. Gate level model (Structural level)
 
 
 The gate-level model in Verilog is a low-level digital circuit modeling style that describes the circuit using a collection of logic gates and their interconnections. In this model, Verilog code is written as a netlist of gates that are interconnected to form the circuit.
